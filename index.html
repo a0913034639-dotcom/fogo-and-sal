@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FOGO &amp; SAL 焰鹽｜當代巴西直火料理</title>
+  <meta name="description" content="FOGO & SAL 焰鹽 — 源自聖保羅現代主義美學，以南美相思木直火與大西洋海鹽，演繹極簡當代巴西風土餐桌。" />
+  <meta property="og:title" content="FOGO & SAL 焰鹽｜當代巴西直火料理" />
+  <meta property="og:description" content="直火・海鹽・當代巴西風土。預約您的季節餐桌。" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Cormorant Garamond + Noto Serif TC + Plus Jakarta Sans + Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Architectural Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-lockup" aria-label="FOGO & SAL 焰鹽 首頁">
+        <span class="brand-en">FOGO &amp; SAL</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-zh">焰鹽</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主導覽列">
+        <a href="#philosophy" class="nav-link">風土哲學</a>
+        <a href="#menu" class="nav-link">季節菜單</a>
+        <a href="#location" class="nav-link">空間與位置</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm js-open-booking" aria-haspopup="dialog">
+          線上訂位
+        </button>
+        <button type="button" class="menu-toggle" id="mobileMenuToggle" aria-label="開啟選單" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-drawer-nav" aria-label="行動版導覽">
+        <a href="#philosophy" class="mobile-nav-link">01 &nbsp; 風土哲學</a>
+        <a href="#menu" class="mobile-nav-link">02 &nbsp; 季節菜單</a>
+        <a href="#location" class="mobile-nav-link">03 &nbsp; 空間與位置</a>
+        <button type="button" class="btn btn-primary btn-full js-open-booking">前往線上訂位</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero.svg"
+          alt="FOGO & SAL 焰鹽 — 聖保羅現代主義建築風格餐廳與炭火直烤吧檯"
+          class="hero-img"
+          id="heroImg"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top-meta">
+          <span class="eyebrow">SÃO PAULO MODERNISM · TAIPEI</span>
+          <span class="status-pill" id="liveOpenStatus" aria-live="polite">
+            <span class="status-dot"></span>
+            <span class="status-text">載入營業狀態中</span>
+          </span>
+        </div>
+
+        <div class="hero-headline-block">
+          <h1 class="hero-title">
+            <span class="hero-title-en">FOGO &amp; SAL</span>
+            <span class="hero-title-zh">焰鹽・當代巴西料理</span>
+          </h1>
+          <p class="hero-subtitle">
+            取法聖保羅現代建築的純粹線條與靜謐留白，<br class="hide-sm" />
+            以相思木炭火與大西洋結晶海鹽，喚醒南美大地的原始風土。
+          </p>
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg js-open-booking">
+              預約您的餐桌
+            </button>
+            <a href="#menu" class="btn btn-outline-light btn-lg">
+              瀏覽季節菜單
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span>SCROLL</span>
+          <span class="scroll-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Philosophy & Architectural Space -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-kicker">01 / PHILOSOPHY &amp; SPACE</span>
+            <h2 class="section-title">火候與留白之間，<br />重譯巴西風土</h2>
+          </div>
+          <p class="section-lead">
+            不同於傳統巴西窯烤的喧囂豪放，FOGO &amp; SAL 焰鹽將南美大陸的熱帶物產、非洲棕櫚油與葡萄牙飲食工藝，收斂進石灰華石材與深色硬木構築的靜謐場域。
+          </p>
+        </div>
+
+        <div class="philosophy-grid">
+          <div class="philosophy-media-wrap">
+            <figure class="architectural-frame">
+              <img
+                src="assets/images/interior.svg"
+                alt="FOGO & SAL 焰鹽 — 溫潤石灰華石牆、巴西硬木餐桌與室內熱帶植栽"
+                class="philosophy-img"
+                loading="lazy"
+              />
+              <figcaption class="frame-caption">
+                <span>SAO PAULO INSPIRED ARCHITECTURE</span>
+                <span>大安區靜巷・石灰華與硬木空間</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="philosophy-pillars">
+            <article class="pillar-item">
+              <span class="pillar-num">01</span>
+              <div class="pillar-body">
+                <h3>直火 Fogo</h3>
+                <p>捨棄繁複醬汁掩蓋，選用龍眼木與相思木炭堆疊雙溫層餘燼，讓 45 日乾式熟成牛臀蓋與當季時蔬在明火與煙燻間釋放深層焦香。</p>
+              </div>
+            </article>
+
+            <article class="pillar-item">
+              <span class="pillar-num">02</span>
+              <div class="pillar-body">
+                <h3>海鹽 Sal</h3>
+                <p>致敬巴西南部牧場最純粹的調味哲學——僅以天然日曬大西洋粗海鹽提引肉汁與海鮮的原始鮮甜，餘韻乾淨而立體。</p>
+              </div>
+            </article>
+
+            <article class="pillar-item">
+              <span class="pillar-num">03</span>
+              <div class="pillar-body">
+                <h3>台灣與南美的風土對話</h3>
+                <p>自米納斯吉拉斯木薯粉、巴伊亞紅棕櫚油至台灣東北角現流海魚與本地香水檸檬，在單一餐盤上寫下跨半球的季節共鳴。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-kicker">02 / SEASONAL MENU</span>
+            <h2 class="section-title">當代巴西季節菜單</h2>
+          </div>
+          <p class="section-lead">
+            每道料理皆可單點品嚐並標示新台幣單價；點擊菜品卡片可查看主廚食材故事與佐餐酒飲建議。
+          </p>
+        </div>
+
+        <!-- Tasting Menu Minimalist Banner -->
+        <div class="tasting-banner">
+          <div class="tasting-banner-info">
+            <span class="tasting-badge">CHEF'S TASTING</span>
+            <h3>焰鹽七道式主廚季節品嚐套餐</h3>
+            <p>完整體驗從開胃小點 Petiscos、巴伊亞海鮮至直火熟成 Picanha 的精選節奏。</p>
+          </div>
+          <div class="tasting-banner-price">
+            <div class="price-figure">NT$ 2,880 <small>/ 位</small></div>
+            <div class="price-note">另計 10% 服務費 · 可加購南美精選餐酒搭配 NT$ 1,450</div>
+          </div>
+        </div>
+
+        <!-- Filter Bar: Categories + Dietary Tags -->
+        <div class="menu-controls" role="region" aria-label="菜單分類與標籤篩選">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="料理分類">
+            <!-- Populated by js/main.js -->
+          </div>
+
+          <div class="tag-filters-row">
+            <span class="tag-filter-label">飲食偏好篩選：</span>
+            <div class="tag-pills" id="tagPills">
+              <!-- Populated by js/main.js -->
+            </div>
+            <button type="button" class="reset-filters-btn" id="resetFiltersBtn" hidden>
+              清除篩選
+            </button>
+          </div>
+        </div>
+
+        <!-- Active Result Count -->
+        <div class="menu-meta-bar">
+          <span id="menuResultCount" aria-live="polite">共 12 道季節料理</span>
+          <span class="currency-note">所有價格以新台幣（NT$）計，需另加 10% 服務費</span>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Populated by js/main.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="menu-empty" id="menuEmptyState" hidden>
+          <p>目前沒有符合所有篩選條件的料理。</p>
+          <button type="button" class="btn btn-outline-dark" id="emptyResetBtn">顯示全部季節料理</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Location, Hours & Concierge Section -->
+    <section class="section location-section" id="location">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-kicker">03 / VISIT &amp; HOURS</span>
+            <h2 class="section-title">席次預約與門市資訊</h2>
+          </div>
+          <p class="section-lead">
+            隱藏於大安區綠蔭靜巷的現代石灰華建築，採預約優先制，誠摯邀請您前來感受南美直火的純粹節奏。
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-details-card">
+            <div class="info-block">
+              <span class="info-label">地址 LOCATION</span>
+              <p class="info-primary" id="cfgAddressZh">台北市大安區仁愛路四段 112 巷 18 號 1 樓</p>
+              <p class="info-secondary" id="cfgAddressEn">1F, No. 18, Ln. 112, Sec. 4, Ren'ai Rd., Da'an Dist., Taipei</p>
+              <p class="info-hint" id="cfgMrtInfo">捷運忠孝敦化站 6 號出口步行約 6 分鐘</p>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="text-link" id="cfgMapLink">
+                開啟 Google Maps 路線導航 →
+              </a>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">營業時間 HOURS</span>
+              <ul class="hours-list" id="cfgHoursList">
+                <!-- Populated by js/main.js -->
+              </ul>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">聯繫與預約 CONCIERGE</span>
+              <div class="contact-links-row">
+                <a href="tel:+886227081942" class="text-link" id="cfgPhoneLink">電話：02-2708-1942</a>
+                <a href="mailto:concierge@fogoandsal.tw" class="text-link" id="cfgEmailLink">concierge@fogoandsal.tw</a>
+              </div>
+            </div>
+
+            <div class="location-cta-row">
+              <button type="button" class="btn btn-primary js-open-booking">開啟訂位頁面</button>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" id="cfgIgLink">
+                Instagram
+              </a>
+            </div>
+          </div>
+
+          <!-- Architectural Map / Visual Card -->
+          <div class="architectural-map-card">
+            <div class="map-visual-canvas">
+              <div class="map-grid-lines" aria-hidden="true"></div>
+              <div class="map-street-label street-renai">仁愛路四段 SEC. 4, REN'AI RD.</div>
+              <div class="map-street-label street-anhe">安和路一段 ANHE RD.</div>
+              <div class="map-street-label street-dunhua">敦化南路一段 DUNHUA S. RD.</div>
+              <div class="map-pin">
+                <span class="map-pin-pulse"></span>
+                <span class="map-pin-core"></span>
+                <div class="map-pin-card">
+                  <strong>FOGO &amp; SAL 焰鹽</strong>
+                  <span>仁愛路四段 112 巷 18 號</span>
+                </div>
+              </div>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="map-overlay-cta" id="cfgMapCardBtn">
+                在 Google 地圖中開啟 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-en">FOGO &amp; SAL</span>
+        <span class="footer-sep">·</span>
+        <span>焰鹽當代巴西料理</span>
+      </div>
+      <div class="footer-meta">
+        <span>© 2026 FOGO &amp; SAL. All rights reserved.</span>
+        <span class="footer-note">本網站設定可於 <code>js/config.js</code> 隨時更新真實門市與訂位連結</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-sticky-bar" aria-label="快速行動列">
+    <a href="#menu" class="sticky-action-secondary">查看菜單</a>
+    <button type="button" class="sticky-action-primary js-open-booking">立即訂位</button>
+  </div>
+
+  <!-- Refined Reservation Page / Modal Overlay (方案 B：精緻訂位頁面 -> 導流外部系統) -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" hidden>
+    <div class="modal-surface booking-modal-surface">
+      <button type="button" class="modal-close" id="closeBookingModal" aria-label="關閉訂位視窗">
+        ✕
+      </button>
+
+      <div class="booking-layout">
+        <div class="booking-sidebar">
+          <span class="section-kicker">RESERVATION CONCIERGE</span>
+          <h2 id="bookingModalTitle" class="booking-title">預約您的<br />焰鹽餐桌</h2>
+          <p class="booking-intro">
+            為確保每份直火炭烤料理皆在最佳熟度上桌，我們採時段預約制。請先確認用餐須知與偏好，再選擇您習慣的管道完成席次確認。
+          </p>
+
+          <div class="booking-policies">
+            <h3>用餐須知</h3>
+            <ul id="bookingPolicyList">
+              <!-- Populated by js/main.js -->
+            </ul>
+          </div>
+        </div>
+
+        <div class="booking-main">
+          <div class="booking-step-box">
+            <span class="step-tag">STEP 01 · 預先整理訂位偏好（選填）</span>
+            <p class="step-desc">選擇您的用餐偏好，方便您快速複製貼給 LINE 專人客服，或直接前往線上系統選擇日期。</p>
+
+            <div class="pref-form">
+              <div class="pref-field">
+                <label for="prefGuests">預計人數</label>
+                <select id="prefGuests">
+                  <option value="2 位">2 位</option>
+                  <option value="3 位">3 位</option>
+                  <option value="4 位">4 位</option>
+                  <option value="5 位">5 位</option>
+                  <option value="6 位">6 位</option>
+                  <option value="7 位以上（包廂需求）">7 位以上（包廂需求）</option>
+                </select>
+              </div>
+
+              <div class="pref-field">
+                <label for="prefSession">偏好吃飯時段</label>
+                <select id="prefSession">
+                  <option value="晚餐第一輪 17:30">晚餐第一輪 17:30</option>
+                  <option value="晚餐第二輪 20:00">晚餐第二輪 20:00</option>
+                  <option value="週末午宴 12:00">週末午宴 12:00</option>
+                </select>
+              </div>
+
+              <div class="pref-field pref-field-full">
+                <label for="prefNote">飲食忌口或紀念日備註</label>
+                <input type="text" id="prefNote" placeholder="例如：不吃牛、對甲殼類過敏、週年慶祝…" />
+              </div>
+            </div>
+
+            <div class="pref-summary-bar">
+              <div class="pref-summary-text" id="prefSummaryPreview">
+                您好，我想預約 FOGO &amp; SAL 焰鹽「2 位 / 晚餐第一輪 17:30」。
+              </div>
+              <button type="button" class="copy-pref-btn" id="copyPrefBtn">
+                複製訊息
+              </button>
+            </div>
+          </div>
+
+          <div class="booking-step-box">
+            <span class="step-tag">STEP 02 · 選擇訂位管道（外部導流）</span>
+            <div class="booking-channels">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="channel-card channel-primary" id="bookingInlineBtn">
+                <div>
+                  <strong>前往 inline 線上訂位系統</strong>
+                  <span>即時查看可訂日期、時段與座位席次</span>
+                </div>
+                <span class="channel-arrow">↗</span>
+              </a>
+
+              <a href="#" target="_blank" rel="noopener noreferrer" class="channel-card channel-line" id="bookingLineBtn">
+                <div>
+                  <strong>透過 LINE 官方帳號專人預約</strong>
+                  <span>7 位以上包廂、客製慶生或特殊飲食需求</span>
+                </div>
+                <span class="channel-arrow">↗</span>
+              </a>
+
+              <a href="#" class="channel-card channel-phone" id="bookingPhoneBtn">
+                <div>
+                  <strong id="bookingPhoneTitle">致電餐廳席次管家（02-2708-1942）</strong>
+                  <span>營業日 14:30 – 17:00 由專人接聽服務</span>
+                </div>
+                <span class="channel-arrow">☎</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dish Detail Modal -->
+  <div class="modal-backdrop" id="dishModal" role="dialog" aria-modal="true" aria-labelledby="dishModalTitle" hidden>
+    <div class="modal-surface dish-modal-surface">
+      <button type="button" class="modal-close" id="closeDishModal" aria-label="關閉料理詳情">
+        ✕
+      </button>
+      <div class="dish-modal-body" id="dishModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
